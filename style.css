@@ -1,0 +1,147 @@
+/* Background & Container */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #c7d2fe, #fbcfe8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #e0d7f5;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(111, 45, 168, 0.3);
+  padding: 40px 50px;
+  width: 360px;
+  text-align: center;
+  color: #3e2c62;
+}
+
+/* Titles */
+h1 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #fa7268; /* baby pink */
+  text-shadow: 0 0 10px #fa7268;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #5c4d7d;
+  margin-bottom: 30px;
+}
+
+/* Form styles */
+form {
+  width: 100%;
+}
+
+.subject-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+select.grade, input.credit {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  flex: 1;
+}
+
+select.grade {
+  background: #a8d5ba; /* algae green */
+  color: #2f4f4f;
+  appearance: none;
+  cursor: pointer;
+}
+
+select.grade:focus {
+  box-shadow: 0 0 8px #3a9466;
+}
+
+input.credit {
+  background: #c8e1ff; /* light baby blue */
+  color: #375a7f;
+  text-align: center;
+}
+
+input.credit:focus {
+  box-shadow: 0 0 8px #4a90e2;
+}
+
+/* Remove subject button */
+.removeBtn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 900;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  line-height: 28px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.removeBtn:hover {
+  background: #e84141;
+}
+
+/* Buttons */
+#addSubjectBtn, #calculateBtn {
+  background: #ffb6b9; /* pastel pink */
+  color: #3e2c62;
+  font-weight: 700;
+  font-size: 1.15rem;
+  padding: 14px;
+  border: none;
+  border-radius: 18px;
+  width: 100%;
+  margin-bottom: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 182, 185, 0.5);
+  transition: background 0.3s ease;
+}
+
+#addSubjectBtn:hover {
+  background: #fa949e;
+}
+
+#calculateBtn {
+  background: #82c0cc; /* soft blue-green */
+  color: #f0f9ff;
+  box-shadow: 0 5px 15px rgba(130, 192, 204, 0.6);
+}
+
+#calculateBtn:hover {
+  background: #5ea1ac;
+}
+
+/* Result */
+#result {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3e2c62;
+  margin-top: 10px;
+  min-height: 24px;
+}
+
+/* Footer */
+.footer {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #6b5876;
+  margin-top: 18px;
+}

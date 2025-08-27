@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GradeBuddy</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GradeBuddy</h1>
+    <p class="subtitle">CGPA Calculator with Credits</p>
+
+    <form id="cgpaForm">
+      <div id="subjects">
+        <div class="subject-row">
+          <select class="grade" required>
+            <option value="" disabled selected>Select Grade</option>
+            <option value="10">O</option>
+            <option value="9">A+</option>
+            <option value="8">A</option>
+            <option value="7">B+</option>
+            <option value="6">B</option>
+            <option value="5">C</option>
+            <option value="0">F</option>
+            <option value="0">Ab</option>
+          </select>
+          <input type="number" class="credit" placeholder="Credit" min="0" max="20" required />
+          <button type="button" class="removeBtn" title="Remove subject">×</button>
+        </div>
+      </div>
+
+      <button type="button" id="addSubjectBtn">+ Add Subject</button>
+      <button type="submit" id="calculateBtn">Calculate</button>
+    </form>
+
+    <div id="result"></div>
+
+    <p class="footer">Created by Meraj Fathima</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
