@@ -2,16 +2,16 @@ const express = require('express');
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
-// Serve static files (CSS, JS)
-app.use(express.static(path.join(__dirname)));
+// Serve static files (HTML, CSS, JS) from 'public' folder
+app.use(express.static(path.join(__dirname, 'public')));
 
-// Serve index.html on root route
-app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
+// Serve index.html for all GET requests (helps with routing if needed)
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
 app.listen(PORT, () => {
-  console.log(`GradeBuddy server running on http://localhost:${PORT}`);
+  console.log(`GradeBuddy server running on port ${PORT}`);
 });
